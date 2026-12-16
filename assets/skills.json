@@ -1,13 +1,13 @@
 {
   "title": "Self-rated skills",
   "axes": [
+    { "label": "Agentic AI / LangGraph", "value": 9 },
+    { "label": "RAG & Vector Search", "value": 9 },
+    { "label": "LLM Evals & Guardrails", "value": 8 },
     { "label": "Computer Vision", "value": 9 },
-    { "label": "NLP / LLMs", "value": 9 },
-    { "label": "Deep Learning", "value": 9 },
-    { "label": "GenAI / Diffusion", "value": 8 },
-    { "label": "MLOps / Deployment", "value": 6 },
-    { "label": "Research Writing", "value": 7 },
-    { "label": "Backend (Flask/Django)", "value": 6 },
-    { "label": "Automation (n8n/ComfyUI)", "value": 7 }
+    { "label": "NLP / Fine-tuning", "value": 8 },
+    { "label": "Backend (Spring Boot / Python)", "value": 8 },
+    { "label": "Cloud & Deployment (AWS / Docker)", "value": 7 },
+    { "label": "Customer-facing Delivery", "value": 8 }
   ]
 }
