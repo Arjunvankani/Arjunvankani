@@ -1,0 +1,26 @@
+name: skill-radar
+
+# Redraws assets/radar-*.svg whenever assets/skills.json changes.
+on:
+  push:
+    paths: ["assets/skills.json", "scripts/radar.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install matplotlib
+      - run: python scripts/radar.py
+      - run: |
+          git config user.name  "radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/radar-*.svg
+          git diff --cached --quiet || (git commit -m "radar: redraw" && git push)

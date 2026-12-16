@@ -1,0 +1,22 @@
+name: latest-blog-posts
+
+# Pulls the newest posts from the portfolio's RSS feed into README.md
+# (between the BLOG-POST-LIST markers). Runs daily after the blog bot posts.
+on:
+  schedule:
+    - cron: "15 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://arjunvankani.github.io/arjun/feed.xml"
+          max_post_count: 5
+          commit_message: "readme: sync latest blog posts"
