@@ -173,8 +173,6 @@ CNN + **Deep SORT** tracking, **Omni-Scale** features and FaceNet; U-Net dehazin
 <!-- Drawn nightly from real contributions by .github/workflows/profile-3d.yml -->
 <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart, last 12 months">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arjunvankani&bg_color=0A0F14&color=E7EDF3&line=2DD4BF&point=F5B85C&area=true&area_color=2DD4BF&hide_border=true" width="100%" alt="daily commits, last 31 days">
-
 <img src="https://ghchart.rshah.org/2DD4BF/Arjunvankani" width="90%" alt="contribution heatmap">
 
 </div>
