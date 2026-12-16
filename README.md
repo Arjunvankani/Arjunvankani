@@ -170,9 +170,30 @@ CNN + **Deep SORT** tracking, **Omni-Scale** features and FaceNet; U-Net dehazin
 
 ## `~/` activity
 
+<!-- Drawn nightly from real contributions by .github/workflows/profile-3d.yml -->
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution chart, last 12 months">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arjunvankani&bg_color=0A0F14&color=E7EDF3&line=2DD4BF&point=F5B85C&area=true&area_color=2DD4BF&hide_border=true" width="100%" alt="daily commits, last 31 days">
+
 <img src="https://ghchart.rshah.org/2DD4BF/Arjunvankani" width="90%" alt="contribution heatmap">
 
-<br><br>
+</div>
+
+<details>
+<summary><b>📜 contribution history, year by year</b></summary>
+<br>
+
+| | |
+|---|---|
+| **2025** | <img src="history/2025.svg" width="100%" alt="2025 contributions"> |
+| **2024** | <img src="history/2024.svg" width="100%" alt="2024 contributions"> |
+| **2023** | <img src="history/2023.svg" width="100%" alt="2023 contributions"> |
+
+</details>
+
+<div align="center">
+
+<br>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Arjunvankani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arjunvankani&theme=tokyonight&hide_border=true" width="49%"/>
