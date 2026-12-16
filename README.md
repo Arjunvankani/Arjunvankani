@@ -6,22 +6,22 @@
      Colour mode, so one file serves both GitHub themes. Regenerate with:
        python scripts/dotify.py assets/jacket.jpg -o assets/portrait \
          --cols 65 --equalize --detail 0.55 --color -->
-<img src="assets/portrait.svg" width="300" alt="Arjun Vankani, rendered as a dot matrix">
+<img src="assets/portrait.svg" width="280" alt="Arjun Vankani, rendered as a dot matrix">
 
 <br>
 
-<a href="https://github.com/Arjunvankani">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=6A11CB&center=true&vCenter=true&width=620&lines=Arjun+Vankani;AI+Engineer+%7C+GenAI+-+CV+-+NLP;LLaMA+%2B+CLIP+%2B+Diffusion+%3D+my+playground" alt="typing banner">
+<a href="https://arjunvankani.github.io/arjun/">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=680&lines=Arjun+Vankani+%E2%80%94+Agentic+AI+Engineer;I+take+AI+agents+from+demo+to+production;Routing+%C2%B7+RAG+%C2%B7+Text-to-SQL+%C2%B7+Evals+%C2%B7+Guardrails;Open+to+AI+Agent+%2F+ML+%2F+FDE+roles" alt="typing banner">
 </a>
 
 <br>
 
+<a href="https://arjunvankani.github.io/arjun/"><img src="https://img.shields.io/badge/Portfolio_%2B_live_agent_demo-2DD4BF?style=for-the-badge&logo=githubpages&logoColor=0A0F14" alt="Portfolio"></a>
+<a href="https://arjunvankani.github.io/arjun/blog/"><img src="https://img.shields.io/badge/Blog-F5B85C?style=for-the-badge&logo=rss&logoColor=0A0F14" alt="Blog"></a>
 <a href="https://www.linkedin.com/in/arjun-vankani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:vankaniarjun0103@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://arjunvankani.github.io/arjun/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"></a>
-<a href="https://github.com/Arjunvankani"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-<img src="https://komarev.com/ghpvc/?username=Arjunvankani&style=flat&color=6a11cb&label=profile+views" alt="profile views">
+<img src="https://komarev.com/ghpvc/?username=Arjunvankani&style=flat&color=2DD4BF&label=profile+views" alt="profile views">
 
 </div>
 
@@ -29,31 +29,111 @@
 
 ## `~/` whoami
 
-```console
-$ cat about.txt
+I'm **Arjun**, an AI Engineer in Ahmedabad who ships **multi-agent LLM systems into production**.
+At **OpinionAds** I build a LangGraph **Super Agent** that routes marketing teams' requests to specialist agents —
+**RAG** over company docs (pgvector on Aurora PostgreSQL), a **text-to-SQL** agent for campaign analytics,
+and **tool agents** for surveys, taglines, images and campaign creation — wrapped in **evals and guardrails**.
+
+Before that: **computer-vision research** (person re-ID, dehazing — one book chapter), **Indic-language NLP**,
+and training **100+ learners** as an AI/ML Master Trainer for SAP's Code Unnati program.
+
+```yaml
+role:        AI Engineer · Agentic AI          # OpinionAds, Aug 2025 → now
+looking_for: [AI Agent Engineer, ML Engineer, Forward-Deployed Engineer]
+location:    Ahmedabad, India · open to remote / relocation
+superpower:  turning "cool demo" into "thing the business relies on" — with evals to prove it
+education:   M.Tech ICT (Machine Learning), DA-IICT · B.E. CSE (9.13, top ranker)
 ```
 
-Hi, I'm **Arjun Vankani** — an AI Engineer working across **Generative AI, Computer Vision, and NLP**,
-currently exploring LLaMA fine-tuning, diffusion models, and CLIP-based retrieval.
+---
 
-- 🎓 M.Tech ICT (Machine Learning), Dhirubhai Ambani Institute of ICT — `2022–2024`
-- 🧪 Currently exploring: **LLaMA fine-tuning**, **diffusion models**, **CLIP retrieval**
-- 📘 Book chapter provisionally accepted: *Cybernetic Shield: Securing the Future of Machine Intelligence, 2025*
-- 🥇 Shri Dewang Mehta IT Award — Top Ranker, B.E. (2022)
-- 💬 Fun fact: guest lecturer who still debugs shape mismatches at 2 AM
+## `~/` what I'm shipping
 
-<br>
-
-```python
-class Arjun:
-    def __init__(self):
-        self.role = "AI Engineer & Aspiring Research Scholar"
-        self.focus = ["Generative AI", "Computer Vision", "NLP"]
-        self.currently_exploring = ["LLaMA fine-tuning", "Diffusion models", "CLIP retrieval"]
-
-    def say_hi(self):
-        return "Let's build something intelligent 🚀"
+```mermaid
+flowchart LR
+    U([user message]) --> G{{guardrails}}
+    G -->|blocked| X[[refuse safely]]
+    G --> R{router<br/>structured intent<br/>+ confidence}
+    R -->|low confidence| C[ask to clarify]
+    R --> RAG[RAG agent<br/>pgvector · Aurora]
+    R --> SQL[SQL agent<br/>read-only · validated]
+    R --> T[Tool agents<br/>survey · tagline · image · campaign]
+    RAG --> E[(evals + traces)]
+    SQL --> E
+    T --> E
+    E --> A([grounded answer])
 ```
+
+> **Try a miniature version in your browser →** [arjunvankani.github.io/arjun/#playground](https://arjunvankani.github.io/arjun/#playground)
+
+---
+
+## `~/` latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [Evals before demos: a forward-deployed playbook for shipping AI agents](https://arjunvankani.github.io/arjun/blog/evals-before-demos-fde-playbook/)
+- [Text-to-SQL agents business users can actually trust](https://arjunvankani.github.io/arjun/blog/text-to-sql-agent-guardrails/)
+- [One router to rule them all: what I learned building a multi-agent Super Agent](https://arjunvankani.github.io/arjun/blog/super-agent-routing-langgraph/)
+<!-- BLOG-POST-LIST:END -->
+
+<sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
+
+---
+
+## `~/` selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [Brand Guardian](https://github.com/Arjunvankani/Azure-LLM-ops-Video-Compliance)
+LLM **compliance auditor for video ads**. A LangGraph workflow pulls transcript + OCR via Azure Video Indexer, retrieves policy rules from Azure AI Search, and has Azure OpenAI flag misleading claims. FastAPI + Azure Monitor.
+`LangGraph` `Azure OpenAI` `RAG` `FastAPI`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 [Sandbox-AI](https://github.com/Arjunvankani/Sandbox-ai)
+An agent that **executes tasks inside disposable Docker containers** through a typed tool registry — path-traversal checks, step limits, token accounting, JSONL traces and artifact manifests.
+`Agents` `Tool calling` `Docker` `Tracing`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [Prompt-strategy eval study](https://github.com/Arjunvankani/AI-fynd)
+Zero-shot vs few-shot vs CoT vs **aspect-based** prompting on 200 Yelp reviews — accuracy, ±1 accuracy, MAE and output validity, plus a live feedback dashboard.
+`Evals` `Prompt engineering` `Next.js`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [AI-Network](https://github.com/Arjunvankani/AI-Network)
+**Fully local** RAG server (Ollama + FAISS) that also analyses **live network telemetry** streamed over Socket.IO. Nothing leaves the machine.
+`Ollama` `FAISS` `Socket.IO` `FastAPI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ [Jack AI](https://github.com/Arjunvankani/Jack-ai)
+Voice companion with **long-term memory** (SQLite + ChromaDB), multi-user personalisation and proactive background research.
+`Gemini` `ChromaDB` `Edge-TTS`
+
+</td>
+<td width="50%" valign="top">
+
+### 🕵️ [Person Re-ID for Surveillance](https://github.com/Arjunvankani/Person-Re-identification) · research
+CNN + **Deep SORT** tracking, **Omni-Scale** features and FaceNet; U-Net dehazing beat DCP/COA/FFA/AOD. Led to a book chapter.
+`Deep SORT` `OSNet` `U-Net`
+
+</td>
+</tr>
+</table>
+
+<sub>More: <a href="https://github.com/Arjunvankani/semantic-image-search">CLIP semantic image search</a> · <a href="https://github.com/Arjunvankani/AI_ads">AI Ads studio (Spring Boot)</a> · ComfyUI × n8n automation · Environmental AI toolkit · LlamaWeb</sub>
 
 ---
 
@@ -61,21 +141,25 @@ class Arjun:
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,r,tensorflow,pytorch,opencv,docker,flask,django,unity,git&perline=12" alt="tech stack">
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,java,spring,fastapi,pytorch,tensorflow,opencv,postgres,mysql,aws,azure,docker,git&perline=13" alt="tech stack">
 
----
+<br><br>
 
-<div align="center">
-
-## `~/` skill radar
-
-<!-- Self-rated radar - edit assets/skills.json, .github/workflows/radar.yml redraws it -->
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="assets/radar-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
-  <img src="assets/radar-dark.svg" width="420" alt="skill radar chart">
+  <img src="assets/radar-dark.svg" width="400" alt="skill radar chart">
 </picture>
 
 </div>
@@ -84,118 +168,32 @@ class Arjun:
 
 <div align="center">
 
-## `~/` contribution calendar
+## `~/` activity
 
-<!-- Works immediately, no setup needed -->
-<img src="https://ghchart.rshah.org/6a11cb/Arjunvankani" width="90%" alt="contribution heatmap">
+<img src="https://ghchart.rshah.org/2DD4BF/Arjunvankani" width="90%" alt="contribution heatmap">
 
-<!--
-Optional upgrade: an isometric 3D version of this calendar, refreshed every 6h
-by .github/workflows/metrics.yml. Needs a METRICS_TOKEN secret (see README notes
-below) and won't render until that workflow has run at least once. Once it has,
-swap the line above for:
-<img src="assets/metrics.isocalendar.svg" width="90%" alt="isometric contribution calendar">
--->
-
-</div>
-
----
-
-<div align="center">
-
-## `~/` the numbers
+<br><br>
 
 <img src="https://github-readme-stats.vercel.app/api?username=Arjunvankani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Arjunvankani&theme=tokyonight&hide_border=true" width="49%"/>
 
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arjunvankani&layout=compact&theme=tokyonight&hide_border=true" width="60%"/>
-
-<br><br>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Arjunvankani&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" width="90%">
-
 </div>
+
+---
+
+## `~/` recognition
+
+- 📘 Book chapter: *Deep Learning based Person Re-identification in Surveillance Videos* — *Cybernetic Shield: Securing the Future of Machine Intelligence* (2025, provisionally accepted)
+- 🥇 Shri Dewang Mehta IT Award — top ranker, B.E. (2022)
+- 🤖 3rd place, ROBOFEST 2.0 (GUJCOST) — GPS rover for military & fire-safety use
+- 🎓 Generative AI with LLMs (AWS) · ML Specialization (Stanford) · Neural Networks & Deep Learning (DeepLearning.AI) · Applied ML in Python (U. Michigan)
 
 ---
 
 <div align="center">
 
-## `~/` selected work
+### Hiring for agents, applied AI or forward-deployed work? Let's talk.
 
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌫️ Haze Removal in Re-ID
-Built a **U-Net** based dehazing pipeline, outperforming DCP, COA, FFA & AOD baselines. Synthetic haze generated via beta/airlight tuning for light-to-heavy conditions.
-`U-Net` `Image Restoration` `CV`
-
-</td>
-<td width="50%" valign="top">
-
-### 🕵️ Person Re-ID for Surveillance
-CNN + **Deep SORT** tracking, **Omni-Scale** feature extraction, and **FaceNet** for facial recognition — chained into a full re-identification pipeline.
-`Deep SORT` `Omni-Scale` `FaceNet`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🦙 LlamaWeb
-Fine-tuned **LLaMA** into a domain-aware ChatGPT clone using **LangChain** embeddings for context-aware retrieval, evaluated with BLEU score.
-`LLaMA` `LangChain` `RAG`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 CLIP Semantic Image Search
-Text → Image retrieval engine using **CLIP embeddings**, searchable via CLI or local folders. Query "rainy road at night" and watch it find it.
-`CLIP` `Embeddings` `Semantic Search`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ ComfyUI × n8n Automation
-CSV-driven pipeline that auto-routes tasks (upscale / text2img / video / segmentation / StyleGAN) to ComfyUI — one click, zero manual wiring.
-`n8n` `ComfyUI` `Automation`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌎 Environmental AI Toolkit
-Gradio app bundling sentiment analysis, NER, Q&A, object detection/segmentation, and **Stable Diffusion** scene generation for environmental data.
-`Gradio` `Stable Diffusion` `NLP + CV`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📜 Certifications
-
-<div align="center">
-
-`Applied ML in Python – U. Michigan` `Python for Data Science – IBM` `GenAI with LLMs – AWS`
-`ML Specialization – Stanford` `Neural Networks & Deep Learning – DeepLearning.AI` `Data Analysis with R – Google`
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Talk AI, Research, or Ridiculous Side Projects
-
-<a href="mailto:vankaniarjun0103@gmail.com"><img src="https://img.shields.io/badge/-Say%20Hello-6A11CB?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<sub>`01100001 01110010 01101010 01110101 01101110`</sub>
+<a href="mailto:vankaniarjun0103@gmail.com"><img src="https://img.shields.io/badge/-vankaniarjun0103%40gmail.com-2DD4BF?style=for-the-badge&logo=gmail&logoColor=0A0F14"/></a>
 
 </div>
