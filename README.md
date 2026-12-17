@@ -71,9 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Evals before demos: a forward-deployed playbook for shipping AI agents](https://arjunvankani.github.io/arjun/blog/evals-before-demos-fde-playbook/)
-- [Text-to-SQL agents business users can actually trust](https://arjunvankani.github.io/arjun/blog/text-to-sql-agent-guardrails/)
-- [One router to rule them all: what I learned building a multi-agent Super Agent](https://arjunvankani.github.io/arjun/blog/super-agent-routing-langgraph/)
+- [Benchmarking tool routing accuracy against registry size](https://arjunvankani.github.io/arjun/blog/benchmarking-tool-routing-accuracy-against-registry-size/)
+- [Agent memory: working, episodic and semantic, and what to store](https://arjunvankani.github.io/arjun/blog/agent-memory-types/)
+- [Searching your own photo folders by describing them](https://arjunvankani.github.io/arjun/blog/clip-search-your-own-photos/)
+- [Computer-use and browser agents: powerful, slow, and worth guarding](https://arjunvankani.github.io/arjun/blog/computer-use-browser-agents/)
+- [Fixing the image before recognising the person](https://arjunvankani.github.io/arjun/blog/dehazing-before-reid/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
