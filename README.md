@@ -71,11 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Person Re-Identification Embeddings: Lessons from the Lab](https://arjunvankani.github.io/arjun/blog/person-re-identification-embeddings-lessons-from-the-lab/)
 - [Tokenization explained: why LLMs stumble on numbers and spaces](https://arjunvankani.github.io/arjun/blog/tokenization-explained-why-llms-stumble-on-numbers-and-space/)
 - [LangGraph Subgraphs: Stop Polluting Your Top-Level State](https://arjunvankani.github.io/arjun/blog/langgraph-subgraphs-stop-polluting-your-top-level-state/)
 - [Why Every Mutation Tool in Your Agent Needs a Dry-Run Mode](https://arjunvankani.github.io/arjun/blog/why-every-mutation-tool-in-your-agent-needs-a-dry-run-mode/)
 - [Benchmarking tool routing accuracy against registry size](https://arjunvankani.github.io/arjun/blog/benchmarking-tool-routing-accuracy-against-registry-size/)
-- [Agent memory: working, episodic and semantic, and what to store](https://arjunvankani.github.io/arjun/blog/agent-memory-types/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
