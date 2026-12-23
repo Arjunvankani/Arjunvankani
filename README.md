@@ -71,11 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Testing isolated tool execution in disposable Docker environments](https://arjunvankani.github.io/arjun/blog/testing-isolated-tool-execution-in-disposable-docker-environ/)
 - [Similarity thresholds in RAG are pure engineering theater](https://arjunvankani.github.io/arjun/blog/similarity-thresholds-in-rag-are-pure-engineering-theater/)
 - [Person Re-Identification Embeddings: Lessons from the Lab](https://arjunvankani.github.io/arjun/blog/person-re-identification-embeddings-lessons-from-the-lab/)
 - [Tokenization explained: why LLMs stumble on numbers and spaces](https://arjunvankani.github.io/arjun/blog/tokenization-explained-why-llms-stumble-on-numbers-and-space/)
 - [LangGraph Subgraphs: Stop Polluting Your Top-Level State](https://arjunvankani.github.io/arjun/blog/langgraph-subgraphs-stop-polluting-your-top-level-state/)
-- [Why Every Mutation Tool in Your Agent Needs a Dry-Run Mode](https://arjunvankani.github.io/arjun/blog/why-every-mutation-tool-in-your-agent-needs-a-dry-run-mode/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
