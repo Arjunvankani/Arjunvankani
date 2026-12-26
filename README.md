@@ -71,11 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Function Calling Under the Hood: How GPT and Claude Differ](https://arjunvankani.github.io/arjun/blog/function-calling-under-the-hood-how-gpt-and-claude-differ/)
 - [Designing Checkpoints and State in LangGraph Multi-Agent Systems](https://arjunvankani.github.io/arjun/blog/designing-checkpoints-and-state-in-langgraph-multi-agent-sys/)
 - [Categorizing Agent Tool Errors: Retries, Repairs, and Hard Stops](https://arjunvankani.github.io/arjun/blog/categorizing-agent-tool-errors-retries-repairs-and-hard-stop/)
 - [Testing isolated tool execution in disposable Docker environments](https://arjunvankani.github.io/arjun/blog/testing-isolated-tool-execution-in-disposable-docker-environ/)
 - [Similarity thresholds in RAG are pure engineering theater](https://arjunvankani.github.io/arjun/blog/similarity-thresholds-in-rag-are-pure-engineering-theater/)
-- [Person Re-Identification Embeddings: Lessons from the Lab](https://arjunvankani.github.io/arjun/blog/person-re-identification-embeddings-lessons-from-the-lab/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
