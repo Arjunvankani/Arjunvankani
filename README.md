@@ -71,11 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Testing Intent Latency Across Local Ollama vs Cloud APIs](https://arjunvankani.github.io/arjun/blog/testing-intent-latency-across-local-ollama-vs-cloud-apis/)
 - [Stop Building Complex Routers: Let LLMs Inspect Their Own State](https://arjunvankani.github.io/arjun/blog/stop-building-complex-routers-let-llms-inspect-their-own-sta/)
 - [Running ONNX Vision Models in OpenCV DNN: Where Pipelines Silently Fail](https://arjunvankani.github.io/arjun/blog/running-onnx-vision-models-in-opencv-dnn-where-pipelines-sil/)
 - [Function Calling Under the Hood: How GPT and Claude Differ](https://arjunvankani.github.io/arjun/blog/function-calling-under-the-hood-how-gpt-and-claude-differ/)
 - [Designing Checkpoints and State in LangGraph Multi-Agent Systems](https://arjunvankani.github.io/arjun/blog/designing-checkpoints-and-state-in-langgraph-multi-agent-sys/)
-- [Categorizing Agent Tool Errors: Retries, Repairs, and Hard Stops](https://arjunvankani.github.io/arjun/blog/categorizing-agent-tool-errors-retries-repairs-and-hard-stop/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
