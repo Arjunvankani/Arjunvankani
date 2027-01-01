@@ -71,11 +71,11 @@ flowchart LR
 ## `~/` latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [LoRA under the hood: why low-rank decomposition works](https://arjunvankani.github.io/arjun/blog/lora-under-the-hood-why-low-rank-decomposition-works/)
 - [Handling Human Approvals and State Checkpoints in LangGraph](https://arjunvankani.github.io/arjun/blog/handling-human-approvals-and-state-checkpoints-in-langgraph/)
 - [Validating MCP Tool Invocations at the Transport Layer](https://arjunvankani.github.io/arjun/blog/validating-mcp-tool-invocations-at-the-transport-layer/)
 - [Testing Intent Latency Across Local Ollama vs Cloud APIs](https://arjunvankani.github.io/arjun/blog/testing-intent-latency-across-local-ollama-vs-cloud-apis/)
 - [Stop Building Complex Routers: Let LLMs Inspect Their Own State](https://arjunvankani.github.io/arjun/blog/stop-building-complex-routers-let-llms-inspect-their-own-sta/)
-- [Running ONNX Vision Models in OpenCV DNN: Where Pipelines Silently Fail](https://arjunvankani.github.io/arjun/blog/running-onnx-vision-models-in-opencv-dnn-where-pipelines-sil/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>New post most days · auto-synced from the <a href="https://arjunvankani.github.io/arjun/feed.xml">RSS feed</a></sub>
